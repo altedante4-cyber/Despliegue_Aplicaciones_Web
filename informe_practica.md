@@ -24,7 +24,7 @@ Instalación, configuración, PHP y pruebas de carga.
 
 ## 1. Entorno e instalación
 
-La práctica se realizó directamente en este equipo con Ubuntu 24.04.5 LTS. La interfaz Wi-Fi tenía la dirección `192.168.1.38`. Se instalaron Apache2, PHP con el módulo de Apache y ApacheBench (`apache2-utils`). Las versiones comprobadas fueron Apache 2.4.58 (Ubuntu), PHP 8.3.6 y ApacheBench 2.3. La salida completa está en [apache_version.txt](evidencias/apache_version.txt), [php_version.txt](evidencias/php_version.txt) y [ab_version.txt](evidencias/ab_version.txt).
+La práctica se realizo con Ubuntu 24.04.5 LTS. La interfaz Wi-Fi tenía la dirección `192.168.1.38`. Se instalaron Apache2, PHP con el módulo de Apache y ApacheBench (`apache2-utils`). Las versiones comprobadas fueron Apache 2.4.58 (Ubuntu), PHP 8.3.6 y ApacheBench 2.3. La salida completa está en [apache_version.txt](evidencias/apache_version.txt), [php_version.txt](evidencias/php_version.txt) y [ab_version.txt](evidencias/ab_version.txt).
 
 Después de instalar Apache, el servicio quedó activo y la página predeterminada respondió HTTP 200. La captura 00 conserva esa primera comprobación antes de personalizar el sitio.
 

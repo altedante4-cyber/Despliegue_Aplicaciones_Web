@@ -25,13 +25,12 @@ Instalación, bloques de servidor, PHP-FPM y pruebas de carga.
 
 ## 1. Entorno e instalación
 
-La práctica se realizó en Ubuntu 24.04.5 LTS directamente en el equipo, no dentro de una máquina virtual. La interfaz Wi-Fi tenía la dirección `192.168.1.38`; por tanto, no se cambió la red del equipo entre NAT y puente. Se instalaron Nginx, PHP-FPM, PHP CLI y ApacheBench (`apache2-utils`). Versiones: Nginx 1.24.0 (Ubuntu), PHP 8.3.6 y ApacheBench 2.3. Las salidas están en [nginx_version.txt](evidencias/nginx_version.txt), [php_version.txt](evidencias/php_version.txt) y [ab_version.txt](evidencias/ab_version.txt).
+La práctica se realizó en Ubuntu 24.04.5 LTS  . La interfaz Wi-Fi tenía la dirección `192.168.1.38` Se instalaron Nginx, PHP-FPM, PHP CLI y ApacheBench (`apache2-utils`). Versiones: Nginx 1.24.0 (Ubuntu), PHP 8.3.6 y ApacheBench 2.3. Las salidas están en [nginx_version.txt](evidencias/nginx_version.txt), [php_version.txt](evidencias/php_version.txt) y [ab_version.txt](evidencias/ab_version.txt).
 
 La página predeterminada respondió HTTP 200 antes de cambiar el puerto y el contenido. La captura 00 muestra la bienvenida inicial de Nginx. Se guardó la configuración efectiva inicial en [nginx_T_base.txt](evidencias/nginx_T_base.txt), se validó con `nginx -t` y se copió `/etc/nginx/nginx.conf` a `/etc/nginx/nginx.conf.backup` antes de modificar los sitios.
 
 ![Captura 00: página predeterminada de Nginx](evidenciasNginx/capturas/00_nginx_predeterminada.png)
 
-Al preparar el puerto `8080`, se detuvo el proceso Java que lo ocupaba, con autorización previa. Nginx y PHP-FPM quedaron activos como servicios de `systemd`; sus estados están en [nginx_status_final.txt](evidencias/nginx_status_final.txt) y [php_fpm_status_final.txt](evidencias/php_fpm_status_final.txt).
 
 ## 2. Estructura y directivas de Nginx
 
