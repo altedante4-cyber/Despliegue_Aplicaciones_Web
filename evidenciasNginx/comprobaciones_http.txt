@@ -1,0 +1,17 @@
+http://michael-victus:8080/ HTTP 200 bytes=1589
+http://michael-victus:8080/info.html HTTP 200 bytes=403
+http://michael-victus:8080/carpeta/ HTTP 403 bytes=162
+http://michael-victus:8080/tmp/prueba.html HTTP 200 bytes=220
+http://michael-victus:8080/phpinfo.php HTTP 200 bytes=69519
+http://michael-victus:8080/archivos.php HTTP 200 bytes=206
+http://noticias.michaelaguilar.daw:8080/ HTTP 200 bytes=416
+
+Redireccion:
+HTTP/1.1 301 Moved Permanently
+Server: nginx/1.24.0 (Ubuntu)
+Date: Sat, 05 Dec 2026 20:27:12 GMT
+Content-Type: text/html
+Content-Length: 178
+Connection: keep-alive
+Location: http://michael-victus:8080/
+

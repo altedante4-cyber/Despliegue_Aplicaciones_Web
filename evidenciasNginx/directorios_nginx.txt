@@ -1,0 +1,20 @@
+total 88
+drwxr-xr-x   8 root root  4096 Dec  5 21:24 .
+drwxr-xr-x 156 root root 12288 Dec  5 21:21 ..
+drwxr-xr-x   2 root root  4096 Nov 19 14:34 conf.d
+-rw-r--r--   1 root root  1125 Nov 30  2023 fastcgi.conf
+-rw-r--r--   1 root root  1055 Nov 30  2023 fastcgi_params
+-rw-r--r--   1 root root  2837 Nov 30  2023 koi-utf
+-rw-r--r--   1 root root  2223 Nov 30  2023 koi-win
+-rw-r--r--   1 root root  5465 Nov 30  2023 mime.types
+drwxr-xr-x   2 root root  4096 Nov 19 14:34 modules-available
+drwxr-xr-x   2 root root  4096 Nov 19 14:34 modules-enabled
+-rw-r--r--   1 root root  1446 Nov 30  2023 nginx.conf
+-rw-r--r--   1 root root  1446 Dec  5 21:24 nginx.conf.backup
+-rw-r--r--   1 root root   180 Nov 30  2023 proxy_params
+-rw-r--r--   1 root root   636 Nov 30  2023 scgi_params
+drwxr-xr-x   2 root root  4096 Dec  5 21:24 sites-available
+drwxr-xr-x   2 root root  4096 Dec  5 21:24 sites-enabled
+drwxr-xr-x   2 root root  4096 Dec  5 21:21 snippets
+-rw-r--r--   1 root root   664 Nov 30  2023 uwsgi_params
+-rw-r--r--   1 root root  3071 Nov 30  2023 win-utf

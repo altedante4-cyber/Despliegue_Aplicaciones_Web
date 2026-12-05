@@ -1,0 +1,5 @@
+f: /srv/tmpweb/prueba.html
+drwxr-xr-x root root /
+drwxr-xr-x root root srv
+drwxr-xr-x root root tmpweb
+-rw-r--r-- root root prueba.html

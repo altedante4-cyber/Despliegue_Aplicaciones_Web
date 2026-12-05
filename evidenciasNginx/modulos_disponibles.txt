@@ -1,0 +1,13 @@
+Nginx module package paths:
+/etc/nginx/modules-available:
+total 8
+drwxr-xr-x 2 root root 4096 Nov 19 14:34 .
+drwxr-xr-x 8 root root 4096 Dec  5 21:24 ..
+
+/etc/nginx/modules-enabled:
+total 8
+drwxr-xr-x 2 root root 4096 Nov 19 14:34 .
+drwxr-xr-x 8 root root 4096 Dec  5 21:24 ..
+
+ls: cannot access '/usr/share/nginx/modules-available': No such file or directory
+ls: cannot access '/usr/lib/nginx/modules': No such file or directory

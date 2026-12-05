@@ -1,0 +1,1 @@
+2026/12/05 21:28:07 [error] 102605#102605: *12074 directory index of "/var/www/html/carpeta/" is forbidden, client: 192.168.1.38, server: michael-victus, request: "GET /carpeta/ HTTP/1.1", host: "michael-victus:8080"

@@ -1,0 +1,5 @@
+2026/12/05 21:21:45 [notice] 96791#96791: using inherited sockets from "5;6;"
+2026/12/05 21:24:35 [error] 99424#99424: *12 directory index of "/var/www/html/carpeta/" is forbidden, client: 127.0.0.1, server: michael-victus, request: "GET /carpeta/ HTTP/1.1", host: "michael-victus"
+2026/12/05 21:25:09 [error] 99419#99419: *21 directory index of "/var/www/html/carpeta/" is forbidden, client: 192.168.1.38, server: michael-victus, request: "GET /carpeta/ HTTP/1.1", host: "michael-victus:8080"
+2026/12/05 21:25:43 [error] 102596#102596: *36 directory index of "/var/www/html/carpeta/" is forbidden, client: 192.168.1.38, server: michael-victus, request: "GET /carpeta/ HTTP/1.1", host: "michael-victus:8080"
+2026/12/05 21:27:12 [error] 102604#102604: *12066 directory index of "/var/www/html/carpeta/" is forbidden, client: 192.168.1.38, server: michael-victus, request: "GET /carpeta/ HTTP/1.1", host: "michael-victus:8080"

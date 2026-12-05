@@ -1,0 +1,17 @@
+● php8.3-fpm.service - The PHP 8.3 FastCGI Process Manager
+     Loaded: loaded (/usr/lib/systemd/system/php8.3-fpm.service; enabled; preset: enabled)
+     Active: active (running) since Sat 2026-12-05 21:24:25 CET; 8min ago
+       Docs: man:php-fpm8.3(8)
+    Process: 99409 ExecStartPost=/usr/lib/php/php-fpm-socket-helper install /run/php/php-fpm.sock /etc/php/8.3/fpm/pool.d/www.conf 83 (code=exited, status=0/SUCCESS)
+   Main PID: 99404 (php-fpm8.3)
+     Status: "Processes active: 0, idle: 2, Requests: 4007, slow: 0, Traffic: 0req/sec"
+      Tasks: 3 (limit: 6236)
+     Memory: 8.1M (peak: 12.2M swap: 3.7M swap peak: 3.7M)
+        CPU: 1.565s
+     CGroup: /system.slice/php8.3-fpm.service
+             ├─99404 "php-fpm: master process (/etc/php/8.3/fpm/php-fpm.conf)"
+             ├─99407 "php-fpm: pool www"
+             └─99408 "php-fpm: pool www"
+
+Dec 05 21:24:25 michael-Victus-by-HP-Laptop-16-e0xxx systemd[1]: Starting php8.3-fpm.service - The PHP 8.3 FastCGI Process Manager...
+Dec 05 21:24:25 michael-Victus-by-HP-Laptop-16-e0xxx systemd[1]: Started php8.3-fpm.service - The PHP 8.3 FastCGI Process Manager.
