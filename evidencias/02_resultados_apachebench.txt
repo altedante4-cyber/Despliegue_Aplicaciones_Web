@@ -1,0 +1,15 @@
+Resultados ApacheBench transcritos de la tabla del informe recuperado.
+Cada ensayo: 1000 solicitudes. PHP se midió con -l por longitud variable de phpinfo().
+Estas filas resumen los valores publicados; no son las salidas completas originales de ab.
+
+Contenido       Concurrencia  Completadas  Fallidas  Media solicitud (ms)  Media concurrente (ms)  Peticiones/s  Transferencia (KB/s)
+info.html       1             1000         0         0.157                 0.157                   6370.97       2700.20
+info.html       10            1000         0         0.608                 0.061                   16459.82      6976.14
+info.html       50            1000         0         3.028                 0.061                   16514.19      6999.18
+phpinfo.php     1             1000         0         0.523                 0.523                   1912.97       137554.17
+phpinfo.php     10            1000         0         0.965                 0.096                   10366.88      745452.74
+phpinfo.php     50            1000         0         4.894                 0.098                   10215.86      734593.13
+
+Pruebas simultáneas: el informe indica otras dos pruebas c=10, 1000 solicitudes
+cada una (una estática y otra PHP), sin fallos. Sus métricas numéricas no aparecen
+en el informe recuperado.

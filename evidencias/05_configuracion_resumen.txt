@@ -1,0 +1,27 @@
+Resumen de configuración transcrito del informe y de la conversación anterior.
+No sustituye a los volcados originales de configuración que faltan.
+
+Puertos:
+Listen 8080
+
+VirtualHost principal:
+<VirtualHost *:8080>
+    ServerName michael-victus
+    DocumentRoot /var/www/html
+</VirtualHost>
+
+Alias descrito:
+Alias /tmp/ /srv/tmpweb/
+<Directory /srv/tmpweb>
+    Options -Indexes
+    Require all granted
+</Directory>
+
+Redirección descrita:
+Redirect permanent /inicio http://michael-victus:8080/
+
+Listado final:
+Options FollowSymLinks
+Indexes desactivado; /carpeta/ devolvía HTTP 403.
+
+PHP se procesaba con mod_php y el módulo php_module; el informe indica mpm_prefork.

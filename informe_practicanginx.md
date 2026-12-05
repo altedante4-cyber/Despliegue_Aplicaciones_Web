@@ -29,7 +29,7 @@ La práctica se realizó en Ubuntu 24.04.5 LTS directamente en el equipo, no den
 
 La página predeterminada respondió HTTP 200 antes de cambiar el puerto y el contenido. La captura 00 muestra la bienvenida inicial de Nginx. Se guardó la configuración efectiva inicial en [nginx_T_base.txt](evidencias/nginx_T_base.txt), se validó con `nginx -t` y se copió `/etc/nginx/nginx.conf` a `/etc/nginx/nginx.conf.backup` antes de modificar los sitios.
 
-![Captura 00: página predeterminada de Nginx](evidencias/capturas/00_nginx_predeterminada.png)
+![Captura 00: página predeterminada de Nginx](evidenciasNginx/capturas/00_nginx_predeterminada.png)
 
 Al preparar el puerto `8080`, se detuvo el proceso Java que lo ocupaba, con autorización previa. Nginx y PHP-FPM quedaron activos como servicios de `systemd`; sus estados están en [nginx_status_final.txt](evidencias/nginx_status_final.txt) y [php_fpm_status_final.txt](evidencias/php_fpm_status_final.txt).
 
@@ -74,9 +74,9 @@ Se añadió en `/etc/hosts` esta asociación, usando el identificador de Michael
 
 El bloque `default` escucha en `8080` para IPv4 e IPv6, usa como nombres principales `michael-victus` y `www.michaelaguilar.daw`, y sirve `/var/www/html`. El sitio se habilita mediante el enlace simbólico `/etc/nginx/sites-enabled/default`. `index.html` es la página principal y `info.html` sirve como recurso estático para ApacheBench.
 
-![Captura 01: página principal](evidencias/capturas/01_inicio.png)
+![Captura 01: página principal](evidenciasNginx/capturas/01_inicio.png)
 
-![Captura 02: página estática de información](evidencias/capturas/02_info.png)
+![Captura 02: página estática de información](evidenciasNginx/capturas/02_info.png)
 
 Las dos páginas respondieron HTTP 200 en `http://michael-victus:8080/` y `http://michael-victus:8080/info.html`. El resumen de respuestas está en [comprobaciones_http.txt](evidencias/comprobaciones_http.txt).
 
@@ -94,9 +94,9 @@ location /carpeta/ {
 
 Nginx mostró los dos archivos (captura 08). Luego se restauró la configuración final, que contiene `autoindex off`; `/carpeta/` volvió a responder 403. Desactivar el listado evita revelar nombres y organización de ficheros a quien explore el sitio, aunque no sustituye permisos ni reglas de acceso: un archivo conocido todavía puede servirse si es público.
 
-![Captura 03: listado desactivado](evidencias/capturas/03_carpeta_sin_autoindex.png)
+![Captura 03: listado desactivado](evidenciasNginx/capturas/03_carpeta_sin_autoindex.png)
 
-![Captura 08: listado habilitado temporalmente](evidencias/capturas/08_carpeta_autoindex_activo.png)
+![Captura 08: listado habilitado temporalmente](evidenciasNginx/capturas/08_carpeta_autoindex_activo.png)
 
 ## 6. Alias a una ruta externa
 
@@ -111,7 +111,7 @@ location /tmp/ {
 
 `http://michael-victus:8080/tmp/prueba.html` respondió HTTP 200 (captura 04). `namei -l` mostró los permisos de cada componente de la ruta en [alias_permisos.txt](evidencias/alias_permisos.txt). Se usa `alias` porque `/tmp/` debe corresponder directamente a `/srv/tmpweb/`; con `root`, Nginx añadiría la URI completa a la raíz configurada. Si Nginx no puede atravesar un directorio o leer el fichero, la solicitud suele fallar con 403 y el registro indica la ruta.
 
-![Captura 04: página servida con Alias](evidencias/capturas/04_alias.png)
+![Captura 04: página servida con Alias](evidenciasNginx/capturas/04_alias.png)
 
 ## 7. Redirección
 
@@ -128,7 +128,7 @@ La respuesta observada se incluye en [comprobaciones_http.txt](evidencias/compro
 
 Se creó `/etc/nginx/sites-available/noticias` y se habilitó mediante el enlace simbólico `/etc/nginx/sites-enabled/noticias`. El bloque escucha también en `8080`, reconoce `noticias.michaelaguilar.daw` y usa `/var/www/noticias` como raíz.
 
-![Captura 05: segundo sitio de noticias](evidencias/capturas/05_noticias.png)
+![Captura 05: segundo sitio de noticias](evidenciasNginx/capturas/05_noticias.png)
 
 La URL `http://noticias.michaelaguilar.daw:8080/` respondió HTTP 200 y mostró el contenido de noticias. Nginx primero recibe la conexión en el puerto y dirección `listen`, y después compara el encabezado HTTP `Host` con `server_name`; así selecciona el bloque coincidente. Si no encuentra coincidencia, usa el servidor predeterminado para esa combinación de dirección y puerto.
 
@@ -158,9 +158,9 @@ PHP-FPM ejecuta los scripts PHP como un servicio separado; Nginx les pasa solici
 
 `phpinfo.php` confirmó que se está procesando PHP mediante FPM (captura 06). `archivos.php` devuelve solo los nombres de archivos dentro del directorio público de la práctica (captura 07); se limitó el ejemplo para no recorrer rutas sensibles del equipo. No debe dejarse `phpinfo.php` publicado en un servidor de producción porque muestra detalles del entorno.
 
-![Captura 06: phpinfo procesado por FPM](evidencias/capturas/06_phpinfo.png)
+![Captura 06: phpinfo procesado por FPM](evidenciasNginx/capturas/06_phpinfo.png)
 
-![Captura 07: salida del script de archivos](evidencias/capturas/07_archivos_php.png)
+![Captura 07: salida del script de archivos](evidenciasNginx/capturas/07_archivos_php.png)
 
 ## 11. ApacheBench y comparación con Apache
 

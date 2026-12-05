@@ -1,0 +1,7 @@
+La siguiente línea sí aparece literalmente en el informe recuperado; fue copiada
+de allí y no recuperada desde /var/log/apache2/access.log:
+
+192.168.1.38 - - [05/Dec/2026:17:07:13 +0100] "GET /info.html HTTP/1.1" 200 415 "-" "curl/8.5.0"
+
+Campos que el informe identifica: IP cliente, ident remoto, usuario autenticado,
+fecha y zona horaria, método/ruta/versión HTTP, estado, bytes, referer y agente.

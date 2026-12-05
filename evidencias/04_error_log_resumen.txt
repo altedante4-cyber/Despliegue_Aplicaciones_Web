@@ -1,0 +1,9 @@
+Resumen transcrito del informe recuperado; no se conservó la línea original completa
+de /var/log/apache2/error.log.
+
+Código mencionado: AH01276
+Ruta: /var/www/html/carpeta/
+Causa: no existía DirectoryIndex y el listado generado estaba desactivado mediante
+Options (Indexes no estaba permitido).
+Respuesta: HTTP 403, comportamiento final intencional para impedir el listado.
+Durante la demostración, Indexes se habilitó temporalmente y se observó el listado.

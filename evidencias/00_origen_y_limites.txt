@@ -1,0 +1,16 @@
+RECUPERACION DE EVIDENCIAS APACHE
+
+Estos ficheros reúnen los datos de Apache que todavía aparecen en el informe recuperado:
+/home/michael/recuperacion_apache/informe_practica.md
+
+No son copias byte a byte de los TXT originales. Los registros, volcados completos de
+configuración y salidas completas de ApacheBench no están en el proyecto recuperado,
+su historial Git ni su rama remota. Los valores que sí constan en el informe se
+transcribieron aquí; donde no había una línea original se indica que es un resumen.
+
+Material original recuperado:
+- informe_practica.md
+- ocho capturas PNG en evidencias/capturas/
+
+Commit del repositorio recuperado:
+5ab66d8ccc510059fda4435fc57cc85ed3ce078f

@@ -1,0 +1,14 @@
+Entorno Apache recuperado del informe
+
+Sistema: Ubuntu 24.04.5 LTS
+Dirección IP: 192.168.1.38
+Servidor: Apache/2.4.58 (Ubuntu)
+PHP: 8.3.6
+ApacheBench: 2.3
+Puerto configurado: 8080
+Estado de Apache registrado: activo
+Validación registrada: apache2ctl configtest -> Syntax OK
+
+Nota: el informe conservado no incluye los volcados originales de apache2 -v,
+php -v, systemctl status ni apache2ctl configtest. Estos valores se transcriben
+del informe Markdown recuperado.
